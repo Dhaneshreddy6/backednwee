@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\AuthService",
+    "\\AuthService\\DTOs",
+    "\\HotelService",
+    "\\LoyaltyService",
+    "\\LoyaltyService\\DTOs",
+    "\\PaymentService",
+    "\\PaymentService\\DTOs",
+    "\\ReviewService",
+    "\\ReviewService\\DTOs"
+  ],
+  "SelectedNode": "\\AuthService\\DTOs\\UserDtos.cs",
+  "PreviewInSolutionExplorer": false
+}
